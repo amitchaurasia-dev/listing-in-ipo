@@ -31,7 +31,6 @@ export default function IpoDetails() {
         <span>{ipo.companyName}</span>
       </div>
 
-      {/* Company Header */}
       <div className="details-header-card">
         <div>
           <div className="badge-row">
